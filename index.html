@@ -672,59 +672,6 @@ function draw() {
 
 // ゲームループの開始
 requestAnimationFrame(gameLoop);
-</script>
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>カメうさ・サバイバーズ</title>
-    <style>
-        body { margin: 0; padding: 0; background-color: #000; overflow: hidden; touch-action: none; display: flex; justify-content: center; align-items: center; width: 100vw; height: 100vh; }
-        #game-container { width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; position: relative; }
-        canvas { max-width: 100%; max-height: 100%; object-fit: contain; background-color: #3b5e2b; border: 2px solid #555; }
-        #ui-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; padding: 15px; color: white; font-family: sans-serif; text-shadow: 1px 1px 2px #000; }
-        #select-screen, #level-up-screen, #result-screen { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 10; pointer-events: auto; }
-        .ui-element { font-size: 16px; font-weight: bold; margin-bottom: 3px; }
-        #timer-display { position: absolute; top: 15px; left: 50%; transform: translateX(-50%); font-size: 28px; color: #FFEB3B; }
-        #boss-hp-container { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); width: 70%; height: 15px; background-color: #444; border: 2px solid #fff; border-radius: 10px; overflow: hidden; display: none; }
-        #boss-hp-bar { width: 100%; height: 100%; background-color: #ff0055; transition: width 0.1s; }
-        .btn { padding: 12px 30px; font-size: 18px; font-weight: bold; margin: 10px; cursor: pointer; border: none; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
-        #btn-turtle { background: linear-gradient(135deg, #4CAF50, #2E7D32); color: white; }
-        #btn-rabbit { background: linear-gradient(135deg, #FF9800, #E65100); color: white; }
-    </style>
-</head>
-<body>
 
-<div id="game-container">
-    <canvas id="gameCanvas" width="800" height="600"></canvas>
-    <div id="ui-overlay">
-        <div id="timer-display" class="ui-element">01:00</div>
-        <div id="level-display" class="ui-element">LV: 1</div>
-        <div id="hp-display" class="ui-element">HP: 100 / 100</div>
-        <div id="score-display" class="ui-element">討伐数: 0</div>
-        <div id="weapon-display" class="ui-element"></div>
-        <div id="boss-hp-container"><div id="boss-hp-bar"></div></div>
-    </div>
-    <div id="select-screen">
-        <h2>🐢 カメうさ・サバイバーズ 🐇</h2>
-        <button id="btn-turtle" class="btn">🐢 カメを選択</button>
-        <button id="btn-rabbit" class="btn">🐇 うさぎを選択</button>
-    </div>
-    <div id="level-up-screen"><h2>能力を選択</h2><div id="skill-options"></div></div>
-    <div id="result-screen">
-        <h2 id="result-title">ゲームクリア！</h2>
-        <p id="result-stat"></p>
-        <button onclick="location.reload()" class="btn" style="background:#3b82f6; color:white;">もう一度遊ぶ</button>
-    </div>
-</div>
-
-<script>
-    // ▼ここに以前作ったゲームのJavaScriptロジックをすべて貼り付けてください▼
-    // (※お渡しした最後のスマホ対応版コードの<script>の中身をそのままここに持ってくれば完成です！)
-</script>
-
-</body>
-</html>
 </body>
 </html>
